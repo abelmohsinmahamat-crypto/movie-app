@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #aaa;
+  font-size: 18px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+section h2 {
+  margin-bottom: 20px;
+}
+
+/* FILTER */
+
+.filter {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filter input {
+  flex: 1;
+}
+
+/* FORM */
+
+form {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #1d1d1d;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #e50914;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b20710;
+}
+
+/* MOVIE LIST */
+
+.movie-list {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* MOVIE CARD */
+
+.movie-card {
+  background: #1c1c1c;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 18px;
+}
+
+.movie-info h2 {
+  font-size: 20px;
+}
+
+.movie-info p {
+  color: #bbb;
+  line-height: 1.5;
+}
+
+.movie-info .rating {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.no-movie {
+  color: #aaa;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .app {
+    padding: 15px;
+  }
+
+  .filter {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+}
